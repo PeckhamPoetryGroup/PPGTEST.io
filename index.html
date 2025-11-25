@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peckham Poetry Group</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f5f5f0;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            font-weight: normal;
+            letter-spacing: 0.1em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            letter-spacing: 0.5em;
+            color: #666;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-bottom 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            border-bottom: 1px solid #333;
+        }
+
+        .content {
+            margin-top: 40px;
+        }
+
+        .post {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        .post:last-child {
+            border-bottom: none;
+        }
+
+        .post-date {
+            font-size: 0.9em;
+            color: #999;
+            margin-bottom: 10px;
+        }
+
+        .post-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            font-weight: normal;
+        }
+
+        .post-content {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .post-meta {
+            font-size: 0.85em;
+            color: #666;
+            font-style: italic;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #ccc;
+            text-align: center;
+            font-size: 0.85em;
+            color: #999;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        /* Lo-fi aesthetic touches */
+        .noise {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.03;
+            z-index: 1000;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" /></filter><rect width="100%" height="100%" filter="url(%23noise)" /></svg>');
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="noise"></div>
+    
+    <header>
+        <h1>PECKHAM POETRY GROUP</h1>
+        <div class="subtitle">P P G</div>
+        <nav>
+            <ul>
+                <li><a href="#sessions" class="nav-link active" data-section="sessions">Sessions</a></li>
+                <li><a href="#works" class="nav-link" data-section="works">Works</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <!-- Sessions Section (Homepage) -->
+        <section id="sessions" class="section active">
+            <div class="post">
+                <div class="post-date">15 November 2025</div>
+                <h2 class="post-title">Winter Workshop: Found Poetry</h2>
+                <div class="post-content">
+                    <p>Our latest session explored the art of found poetry, cutting and rearranging text from old newspapers and magazines. The group created stunning collages of words, discovering new meanings in forgotten fragments. Tea was served. Biscuits were consumed.</p>
+                </div>
+                <div class="post-meta">Led by Sarah M. • Attendance: 12</div>
+            </div>
+
+            <div class="post">
+                <div class="post-date">8 November 2025</div>
+                <h2 class="post-title">Open Mic Night Recap</h2>
+                <div class="post-content">
+                    <p>A beautiful evening of shared verses at the local café. Members read their original works ranging from haikus about bus routes to epic odes to corner shops. The atmosphere was electric, the coffee was strong, and the words flowed freely.</p>
+                </div>
+                <div class="post-meta">Hosted at Peckham Levels • 8 readers</div>
+            </div>
+
+            <div class="post">
+                <div class="post-date">1 November 2025</div>
+                <h2 class="post-title">Autumn Series: Urban Landscapes</h2>
+                <div class="post-content">
+                    <p>We wandered the streets with notebooks, capturing the poetry of everyday Peckham. Graffiti, conversations overheard, the rhythm of footsteps—all became material for our urban verses. Some of the best work we've seen this year.</p>
+                </div>
+                <div class="post-meta">Walking workshop • Various locations</div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="section">
+            <h2 class="post-title">Collected Works</h2>
+            <div class="post">
+                <h3>Anthology 2025</h3>
+                <p>Our annual collection featuring poems from all members. Hand-bound, photocopied, imperfect. Available at select local bookshops and our sessions.</p>
+            </div>
+            <div class="post">
+                <h3>Zine Series</h3>
+                <p>Quarterly zines exploring themes of community, place, and memory. Each issue is a collaborative effort, featuring poetry, collage, and experimental typography.</p>
+            </div>
+            <div class="post">
+                <h3>Public Installations</h3>
+                <p>Poetry on bus stops, wheat-pasted verses on walls, words scattered across the neighborhood. We believe poetry should be free and accessible to all.</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="post-title">About PPG</h2>
+            <div class="post-content">
+                <p>Peckham Poetry Group is a loose collective of poets, writers, and word enthusiasts who meet regularly to share work, experiment with form, and celebrate the written word.</p>
+                
+                <p>Founded in 2019, we've grown from a handful of people in a living room to a vibrant community of creators. We believe in:</p>
+                
+                <ul style="margin-left: 30px; margin-top: 15px; margin-bottom: 15px;">
+                    <li>Accessibility over exclusivity</li>
+                    <li>Experimentation over perfection</li>
+                    <li>Community over competition</li>
+                    <li>DIY spirit over commercial polish</li>
+                </ul>
+                
+                <p>All are welcome, regardless of experience. Bring your words, your curiosity, and an open mind.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="post-title">Get In Touch</h2>
+            <div class="post-content">
+                <p>We meet every Thursday evening, 7-9pm, at various locations around Peckham.</p>
+                
+                <p style="margin-top: 20px;"><strong>Email:</strong> hello@peckhampoetry.group</p>
+                <p><strong>Instagram:</strong> @peckhampoetrygroup</p>
+                
+                <p style="margin-top: 20px;">New members always welcome. No sign-up required—just show up with something to read or just your ears to listen.</p>
+                
+                <p style="margin-top: 20px; font-style: italic;">For workshop inquiries, collaboration proposals, or to order our zines, drop us a line.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Peckham Poetry Group • Est. 2019 • Made with care</p>
+    </footer>
+
+    <script>
+        // Simple navigation
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('.section');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Remove active class from all links and sections
+                navLinks.forEach(l => l.classList.remove('active'));
+                sections.forEach(s => s.classList.remove('active'));
+                
+                // Add active class to clicked link
+                link.classList.add('active');
+                
+                // Show corresponding section
+                const sectionId = link.getAttribute('data-section');
+                document.getElementById(sectionId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
